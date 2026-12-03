@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Shelby Vasas 👋
 
-<!--
-**ShelbyVasas/ShelbyVasas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data analyst and software engineer (B.S. Computer Science, BYU–Idaho) focused on **wildlife and nature conservation data**. I like the data side of computing: databases, analysis, and turning messy real-world datasets into answers.
 
-Here are some ideas to get you started:
+**Currently:** mapping how much of the Utah prairie dog's official range falls on protected land, and how strong that protection is — USFWS range data × USGS PAD-US, in Python with GeoPandas, Folium, and matplotlib.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools I reach for:** Python (pandas, GeoPandas, scikit-learn, PySpark) · SQL / PostgreSQL · Streamlit & Plotly · APIs and database design
+
+**Featured projects:**
+- 🐾 **endangered_utah** — protected-lands analysis for the Utah prairie dog (in progress)
+- 🧱 **Lego_Price_Predictions** — pandas exploration + scikit-learn regression on LEGO set pricing
+- 🔎 **iNaturalist** — a small app exploring wildlife observations through the iNaturalist API
+- 📰 **haps_frontend** — interface for my capstone, Haps: sentiment analysis of news articles for political bias
+
+🌐 shelbyvasas.com · Seeking remote data roles in conservation
